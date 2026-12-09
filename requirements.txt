@@ -1,0 +1,6 @@
+# No required dependencies — the project runs on the Python 3.10+ standard
+# library alone.
+#
+# Optional, only needed if you implement the production integrations:
+# psycopg[binary]>=3.1   # for the PgVectorStore stub in document_assistant/vector_store.py
+# openai>=1.0            # alternative to the built-in urllib-based OpenAI-compatible embedder
